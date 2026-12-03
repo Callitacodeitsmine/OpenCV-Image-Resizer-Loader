@@ -14,8 +14,6 @@ A Python and **OpenCV** utility that loads an image in color, displays it in a w
   <img src="Result/input_color.jpg" width="200">
   <img src="Result/input_gray.jpg" width="200">
   <img src="Result/input_gray_scaled.jpg" width="200">
-  <img src="Result/input_unchanged.jpg" width="200">
-   <img src="Result/input_unchanged_scaled.jpg" width="200">
 </div>
 
 ## Prerequisites
